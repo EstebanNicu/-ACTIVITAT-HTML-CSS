@@ -1,0 +1,129 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background-color: #f8b8d0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f1f1f;
+  line-height: 1.45;
+}
+
+header {
+  max-width: 920px;
+  margin: 0 auto 20px auto;
+}
+
+h1 {
+  margin: 0 0 10px 0;
+  color: #008000;
+  font-weight: bold;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0 0 16px 0;
+}
+
+header a {
+  color: #7a1c4b;
+}
+
+.menu-revistes {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  background-color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.menu-revistes a {
+  text-decoration: none;
+  color: #1b4f9c;
+  font-size: 1.05rem;
+}
+
+.menu-revistes a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.revista {
+  background-color: #f5e6ec;
+  border: 3px solid #d6336c;
+  margin-bottom: 20px;
+  padding: 14px 18px;
+}
+
+.revista h2 {
+  margin: 0 0 12px 0;
+  color: #c92a5d;
+  font-size: 1.35rem;
+}
+
+.contingut-revista {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.text-revista {
+  flex: 1;
+}
+
+.text-revista p {
+  margin: 0 0 10px 0;
+}
+
+.destacat-rosa {
+  color: #d6336c;
+  font-weight: bold;
+}
+
+.imatge-enllac img {
+  display: block;
+  width: 210px;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #cccccc;
+}
+
+.fletxa-pujar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-top: 6px;
+  background-color: #ffffff;
+  border: 1px solid #888888;
+  border-radius: 6px;
+  color: #1b4f9c;
+  text-decoration: none;
+  font-size: 1.3rem;
+}
+
+.fletxa-pujar:hover {
+  background-color: #eef4fc;
+}
+
+@media (max-width: 650px) {
+  .contingut-revista {
+    flex-direction: column;
+  }
+
+  .imatge-enllac img {
+    width: 100%;
+    max-width: 260px;
+  }
+}
